@@ -1,0 +1,2 @@
+content swfu-academic-suite chrome/content/
+locale swfu-academic-suite zh-CN locale/zh-CN/

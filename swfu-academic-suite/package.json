@@ -1,0 +1,24 @@
+{
+  "name": "swfu-academic-suite",
+  "version": "2.0.0",
+  "description": "西南林业大学文献智能管理平台",
+  "main": "src/index.ts",
+  "scripts": {
+    "build": "webpack --mode production && node build/postbuild.js",
+    "dev": "webpack --mode development --watch"
+  },
+  "keywords": ["zotero", "plugin", "文献管理", "拉丁学名", "CNKI", "linter"],
+  "author": "SWFU",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "webpack": "^5.0.0",
+    "webpack-cli": "^5.0.0",
+    "ts-loader": "^9.0.0",
+    "archiver": "^6.0.0"
+  },
+  "dependencies": {
+    "zotero-plugin-toolkit": "^1.0.0"
+  }
+}

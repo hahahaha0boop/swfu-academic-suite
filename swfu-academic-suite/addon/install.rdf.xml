@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<RDF xmlns="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:em="http://www.mozilla.org/2004/em-rdf#">
+  <Description about="urn:mozilla:install-manifest">
+    <em:id>swfu-academic-suite@swfu.edu.cn</em:id>
+    <em:version>2.0.0</em:version>
+    <em:type>2</em:type>
+    <em:name>SWFU Academic Suite</em:name>
+    <em:description>西南林业大学文献智能管理平台 - 一键元数据抓取、拉丁学名格式化、规范检查</em:description>
+    <em:creator>SWFU</em:creator>
+    <em:targetApplication>
+      <Description>
+        <em:id>zotero@chnm.gmu.edu</em:id>
+        <em:minVersion>6.0</em:minVersion>
+        <em:maxVersion>7.*</em:maxVersion>
+      </Description>
+    </em:targetApplication>
+  </Description>
+</RDF>
